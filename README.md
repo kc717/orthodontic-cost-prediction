@@ -175,7 +175,7 @@ Results will be documented here after analysis completion:
 
 **Kevin Chen**  
 MS Health Informatics Program  
-[Your email]
+[kc82@iu.edu]
 
 ## License
 
