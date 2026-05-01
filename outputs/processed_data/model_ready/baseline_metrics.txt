@@ -1,0 +1,6 @@
+Baseline: Predict Mean = $3,925.24
+RMSE: $2,353.69
+MAE: $1,945.64
+R²: -0.0001
+Within ±$500: 16.2%
+Within ±$1000: 25.2%
